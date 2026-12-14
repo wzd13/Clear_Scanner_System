@@ -31,7 +31,7 @@ Open a document to reorder pages, add scans, extract a selection, export, or pri
 
 1. In cPanel, open **File Manager** and go to `public_html`.
 2. Create a folder named `crispscan` and open it.
-3. Upload every file from this directory, or upload `crispscan-cpanel.zip` and extract it.
+3. Upload the files from this repository (`index.html`, `.htaccess`, `assets`, `docs`, `README.md`, and `LICENSE`). Do not wrap them in another project folder.
 4. `index.html` must sit at `public_html/crispscan/index.html`. Do not leave an extra nested folder with the same name.
 5. Show hidden files and confirm `.htaccess` was uploaded. It serves `.js` as `application/javascript`. Without that, module scripts fail on some hosts.
 6. Issue a certificate under **SSL/TLS Status** (or AutoSSL).
