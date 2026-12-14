@@ -1,0 +1,21 @@
+# CrispScan Studio — cPanel / Apache / LiteSpeed
+DirectoryIndex index.html
+
+AddType application/javascript .js .mjs
+AddType text/css .css
+AddType image/svg+xml .svg
+AddType application/wasm .wasm
+
+<IfModule mod_mime.c>
+  AddCharset utf-8 .html .css .js .mjs .json
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+</IfModule>
+
+# Keep this folder working when it lives in a subdirectory such as /crispscan/
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^index\.html$ - [L]
+</IfModule>
